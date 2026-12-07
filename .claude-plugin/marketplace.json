@@ -1,0 +1,14 @@
+{
+  "name": "project-docs",
+  "description": "Project documentation writer and updater for Claude Code.",
+  "owner": { "name": "Abdulkhakim", "url": "https://github.com/hhaakkimm" },
+  "plugins": [
+    {
+      "name": "project-docs",
+      "source": "./",
+      "description": "Write, update and rewrite project documentation from the code, then polish it with ste80-humanizer.",
+      "version": "1.0.0",
+      "category": "documentation"
+    }
+  ]
+}

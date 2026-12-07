@@ -1,0 +1,9 @@
+{
+  "name": "project-docs",
+  "description": "Write, update and rewrite project documentation from the code: READMEs, architecture, runbooks, module descriptions. Russian-language reports.",
+  "version": "1.0.0",
+  "author": { "name": "Abdulkhakim", "url": "https://github.com/hhaakkimm" },
+  "homepage": "https://github.com/hhaakkimm/project-docs",
+  "repository": "https://github.com/hhaakkimm/project-docs",
+  "keywords": ["documentation", "readme", "docs", "technical-writing", "ste"]
+}
